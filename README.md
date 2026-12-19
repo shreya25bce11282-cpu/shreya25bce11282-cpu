@@ -1,8 +1,13 @@
+<a id="top"></a>
 <div align="center">
 
 <img src="assets/banner.svg" alt="Shreya Adhikary - AI, Web Dev, 3D and Tech" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=E58AAE&center=true&vCenter=true&width=760&height=40&lines=Edge+AI+on+Raspberry+Pi;Interpretable+ML+%26+NLP;Full-stack+web+with+React+Node+Flask;3D+on+the+web+with+Three.js;Verilog+and+RISC-V+CPU+design" alt="Typing intro"/>
+
+<br/>
+
+<a href="#top"><img src="https://img.shields.io/badge/HOME-722F37?style=for-the-badge&labelColor=120A12&color=722F37" alt="HOME"/></a> <a href="#about"><img src="https://img.shields.io/badge/ABOUT-722F37?style=for-the-badge&labelColor=120A12&color=722F37" alt="ABOUT"/></a> <a href="#projects"><img src="https://img.shields.io/badge/PROJECTS-722F37?style=for-the-badge&labelColor=120A12&color=722F37" alt="PROJECTS"/></a> <a href="#skills"><img src="https://img.shields.io/badge/SKILLS-722F37?style=for-the-badge&labelColor=120A12&color=722F37" alt="SKILLS"/></a> <a href="#hackathons"><img src="https://img.shields.io/badge/HACKATHONS-722F37?style=for-the-badge&labelColor=120A12&color=722F37" alt="HACKATHONS"/></a> <a href="#contact"><img src="https://img.shields.io/badge/CONTACT-722F37?style=for-the-badge&labelColor=120A12&color=722F37" alt="CONTACT"/></a>
 
 <br/>
 
@@ -15,10 +20,28 @@
 
 </div>
 
-## 🍷 About Me &amp; Impact
+<a id="about"></a>
+## About Me
+
+Hi, I'm **Shreya**, a second-year B.Tech CSE student at **VIT Bhopal** who likes building things that actually run, whether that is a model on a Raspberry Pi or a 3D scene you scroll through.
+
+<table align="center"><tr><td align="center" width="25%"><h2>2nd</h2><sub><b>YEAR B.TECH CSE</b></sub></td><td align="center" width="25%"><h2>6</h2><sub><b>FEATURED PROJECTS</b></sub></td><td align="center" width="25%"><h2>3</h2><sub><b>FOCUS AREAS</b></sub></td><td align="center" width="25%"><h2>2</h2><sub><b>TECHFEST IIT BOMBAY BUILDS</b></sub></td></tr></table>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h4>Philosophy</h4>
+Build it end to end, then explain why it works. I like models that can justify their answers and systems that keep working when a sensor, a frame or an input goes wrong.
+</td>
+<td width="50%" valign="top">
+<h4>Mission</h4>
+Turn ideas into working, explainable, human-centred software, from a Raspberry Pi on a classroom wall to a 3D scene on a festival site.
+</td>
+</tr>
+</table>
 
 ```python
-class Shreya:
+class Engineer:
     role       = "B.Tech CSE @ VIT Bhopal (2025-2029)"
     focus      = ["Applied AI / ML", "Edge + embedded systems", "Full-stack web", "3D on the web"]
     languages  = ["Python", "JavaScript", "TypeScript", "Verilog"]
@@ -43,9 +66,10 @@ class Shreya:
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
 
-## 🔶 Featured Projects
+<a id="projects"></a>
+## Featured Projects
 
-### 🔶 [AEGIS-Eco (Team Techtides)](https://github.com/shreya25bce11282-cpu/codeverse_techtides)
+### [AEGIS-Eco (Team Techtides)](https://github.com/shreya25bce11282-cpu/codeverse_techtides)
 *A privacy-first edge device that only spends energy when someone is actually in the room.*
 
 | | |
@@ -68,7 +92,7 @@ flowchart LR
 ```
 <sub>AEGIS-Eco data flow. My part: the Flask backend with relay control, and the dashboard frontend.</sub>
 
-### 🔶 [AI Cognitive Study Coach](https://github.com/shreya25bce11282-cpu/ai-cognitive-study-coach-)
+### [AI Cognitive Study Coach](https://github.com/shreya25bce11282-cpu/ai-cognitive-study-coach-)
 *A study fatigue and burnout tracker.*
 
 | | |
@@ -78,7 +102,7 @@ flowchart LR
 | **Stack** | <img src="https://img.shields.io/badge/React-722F37?style=flat-square&labelColor=120A12" alt="React"/> <img src="https://img.shields.io/badge/Express-722F37?style=flat-square&labelColor=120A12" alt="Express"/> <img src="https://img.shields.io/badge/Node.js-722F37?style=flat-square&labelColor=120A12" alt="Node.js"/> <img src="https://img.shields.io/badge/PostgreSQL-722F37?style=flat-square&labelColor=120A12" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/JavaScript-722F37?style=flat-square&labelColor=120A12" alt="JavaScript"/> |
 
 
-### 🔶 [Behavior Analysis Project](https://github.com/shreya25bce11282-cpu/Behavior-analysis-project)
+### [Behavior Analysis Project](https://github.com/shreya25bce11282-cpu/Behavior-analysis-project)
 *A theory-driven study of sleep, cognition and mood.*
 
 | | |
@@ -88,7 +112,7 @@ flowchart LR
 | **Stack** | <img src="https://img.shields.io/badge/Python-722F37?style=flat-square&labelColor=120A12" alt="Python"/> <img src="https://img.shields.io/badge/Jupyter-722F37?style=flat-square&labelColor=120A12" alt="Jupyter"/> <img src="https://img.shields.io/badge/Interpretable_ML-722F37?style=flat-square&labelColor=120A12" alt="Interpretable_ML"/> <img src="https://img.shields.io/badge/Cognitive_Load_Theory-722F37?style=flat-square&labelColor=120A12" alt="Cognitive_Load_Theory"/> |
 
 
-### 🔶 [Document Q&amp;A System](https://github.com/shreya25bce11282-cpu/Document-Based-Question-Answering-System)
+### [Document Q&amp;A System](https://github.com/shreya25bce11282-cpu/Document-Based-Question-Answering-System)
 *Chat with your PDF and Word files.*
 
 | | |
@@ -98,7 +122,7 @@ flowchart LR
 | **Stack** | <img src="https://img.shields.io/badge/Python-722F37?style=flat-square&labelColor=120A12" alt="Python"/> <img src="https://img.shields.io/badge/Streamlit-722F37?style=flat-square&labelColor=120A12" alt="Streamlit"/> <img src="https://img.shields.io/badge/OpenAI_API-722F37?style=flat-square&labelColor=120A12" alt="OpenAI_API"/> <img src="https://img.shields.io/badge/NLP-722F37?style=flat-square&labelColor=120A12" alt="NLP"/> |
 
 
-### 🔶 [Campus Companion](https://github.com/shreya25bce11282-cpu/Campus-companion)
+### [Campus Companion](https://github.com/shreya25bce11282-cpu/Campus-companion)
 *A mental wellness platform for college freshers.*
 
 | | |
@@ -108,7 +132,7 @@ flowchart LR
 | **Stack** | <img src="https://img.shields.io/badge/React_18-722F37?style=flat-square&labelColor=120A12" alt="React_18"/> <img src="https://img.shields.io/badge/TypeScript-722F37?style=flat-square&labelColor=120A12" alt="TypeScript"/> <img src="https://img.shields.io/badge/Tailwind_CSS-722F37?style=flat-square&labelColor=120A12" alt="Tailwind_CSS"/> <img src="https://img.shields.io/badge/Recharts-722F37?style=flat-square&labelColor=120A12" alt="Recharts"/> |
 
 
-### 🔶 [Techfest 3D Interactive Website (UI/UX)](https://github.com/shreya25bce11282-cpu/Build-in-3D-techfest)
+### [Techfest 3D Interactive Website (UI/UX)](https://github.com/shreya25bce11282-cpu/Build-in-3D-techfest)
 *A cinematic 3D site for Techfest, IIT Bombay.*
 
 | | |
@@ -135,7 +159,8 @@ flowchart LR
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
 
-## 🛠️ Tech Stack &amp; Languages
+<a id="skills"></a>
+## Tech Stack &amp; Skills
 
 <div align="center">
 
@@ -192,7 +217,26 @@ flowchart LR
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
 
-## 📊 GitHub Stats
+<a id="hackathons"></a>
+## Hackathons &amp; Challenges
+
+| Event / Team | Project | What it is |
+|---|---|---|
+| **Team Techtides** | AEGIS-Eco | Raspberry Pi occupancy system that saves energy |
+| **Smart India Hackathon** | Blind-Spot Patrol Drone | A drone that patrols the gaps in CCTV coverage |
+| **Design2Code 2.0** | Student Expense and Budget Tracker | React app for student budgeting |
+| **eYRC Logic Quest** | Verilog design tasks | Pipelined RISC-V CPU, built with Quartus and ModelSim |
+
+## Education
+
+| | |
+|---|---|
+| **B.Tech, Computer Science Engineering** | VIT Bhopal University |
+| **2025 to 2029** | Currently in 2nd year |
+
+<div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
+
+## GitHub Stats
 
 <div align="center">
 
@@ -209,12 +253,13 @@ flowchart LR
 
 <div align="center">
 
-### 📬 Let's Connect
+<a id="contact"></a>
+### Let's Connect
 
 <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-722F37?style=for-the-badge&logo=linkedin&logoColor=E58AAE&labelColor=120A12" alt="LinkedIn"/></a>
 <a href="https://YOUR-PORTFOLIO.example"><img src="https://img.shields.io/badge/Portfolio-722F37?style=for-the-badge&logo=googlechrome&logoColor=E58AAE&labelColor=120A12" alt="Portfolio"/></a>
 <a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-722F37?style=for-the-badge&logo=gmail&logoColor=E58AAE&labelColor=120A12" alt="Email"/></a>
 
-<sub><i>Built with curiosity, caffeine and a lot of burgundy and pink.</i></sub>
+<sub><i>Open to collaborations. Let's build something.</i></sub>
 
 </div>
