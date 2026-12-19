@@ -12,7 +12,7 @@
 <br/>
 
 <img src="https://img.shields.io/badge/B.TECH_CSE-VIT_BHOPAL-722F37?style=for-the-badge&labelColor=120A12&logo=graduationcap&logoColor=E58AAE" alt="B.Tech CSE"/>
-<img src="https://img.shields.io/badge/BATCH-2029-722F37?style=for-the-badge&labelColor=120A12&color=722F37" alt="Batch 2025"/>
+<img src="https://img.shields.io/badge/BATCH-2029-722F37?style=for-the-badge&labelColor=120A12&color=722F37" alt="Batch 2029"/>
 <img src="https://img.shields.io/badge/FOCUS-AI_%C2%B7_COGNITION_%C2%B7_WEB-E58AAE?style=for-the-badge&labelColor=722F37&logoColor=120A12" alt="Focus"/>
 <img src="https://komarev.com/ghpvc/?username=shreya25bce11282-cpu&label=PROFILE+VIEWS&color=722F37&labelColor=120A12&style=for-the-badge" alt="Profile views"/>
 
@@ -98,12 +98,12 @@ flowchart LR
 | | |
 |---|---|
 | **Question** | Do sleep quality and sleep duration differ in how strongly they predict stress, and why? |
-| **Data** | Sleep Health and Lifestyle dataset (Kaggle), self-reported. Sleep duration, sleep quality and stress level. Stress is used as a proxy for mood, and that choice is documented as a limitation. |
+| **Data** | Sleep Health and Lifestyle dataset (Kaggle), self-reported, 374 records after cleaning. Sleep duration, sleep quality and stress level. Stress is used as a proxy for mood, and that choice is documented as a limitation. |
 | **Method** | Data inspection and cleaning, EDA, then simple and multivariate linear regression, followed by a mediation analysis. Interpretability is prioritised over predictive complexity. |
-| **Findings** | Sleep quality shows a strong negative relationship with stress (coefficient about -1.27), while sleep duration is much weaker once quality is controlled (about -0.10). Sleep quality mediates the link between duration and stress. |
+| **Findings** | Sleep quality shows a strong negative relationship with stress (coefficient about -1.2 to -1.3 depending on the model), while sleep duration is much weaker once quality is controlled (about -0.1 to -0.2, and not statistically significant on the full sample). Sleep quality mediates the link between duration and stress. |
 | **Interpretation** | Consistent with cognitive load theory: poor sleep quality adds extraneous load and fragments attention, which is felt subjectively as stress. |
 | **Limits** | Self-reported data, stress as a proxy for mood, cross-sectional design (no causal claims). |
-| **Stack** | <img src="https://img.shields.io/badge/Python-722F37?style=flat-square&labelColor=120A12" alt="Python"/> <img src="https://img.shields.io/badge/Pandas-722F37?style=flat-square&labelColor=120A12" alt="Pandas"/> <img src="https://img.shields.io/badge/Matplotlib-722F37?style=flat-square&labelColor=120A12" alt="Matplotlib"/> <img src="https://img.shields.io/badge/Seaborn-722F37?style=flat-square&labelColor=120A12" alt="Seaborn"/> <img src="https://img.shields.io/badge/Jupyter-722F37?style=flat-square&labelColor=120A12" alt="Jupyter"/> |
+| **Stack** | <img src="https://img.shields.io/badge/Python-722F37?style=flat-square&labelColor=120A12" alt="Python"/> <img src="https://img.shields.io/badge/Pandas-722F37?style=flat-square&labelColor=120A12" alt="Pandas"/> <img src="https://img.shields.io/badge/Statsmodels-722F37?style=flat-square&labelColor=120A12" alt="Statsmodels"/> <img src="https://img.shields.io/badge/Scikit--learn-722F37?style=flat-square&labelColor=120A12" alt="Scikit--learn"/> <img src="https://img.shields.io/badge/Matplotlib-722F37?style=flat-square&labelColor=120A12" alt="Matplotlib"/> <img src="https://img.shields.io/badge/Seaborn-722F37?style=flat-square&labelColor=120A12" alt="Seaborn"/> <img src="https://img.shields.io/badge/Jupyter-722F37?style=flat-square&labelColor=120A12" alt="Jupyter"/> |
 
 ### II. [Predicting Cognitive Fatigue from Digital Interaction Patterns](https://github.com/shreya25bce11282-cpu/Predicting-Cognitive-Fatigue-from-Digital-Interaction-Patterns)
 *Turning cognitive load theory into measurable behavioural features.*
@@ -113,7 +113,7 @@ flowchart LR
 | **Question** | Can attentional depletion, task switching and interface-driven stimulation be operationalised as features that predict cognitive fatigue? |
 | **Data** | Two datasets, both simulated and labelled as such. A self-generated synthetic set built from explicit psychological assumptions, and an independently simulated external set (Mobile Device Usage and User Behavior, Kaggle, 700 samples) used as a cross-check on the feature logic. |
 | **Method** | Three notebooks: data generation, EDA with linear regression, and external validation. |
-| **Findings** | On the synthetic data, late-night usage and interaction density were the strongest predictors (R² about 0.93). On the external data, apps installed (a task-switching proxy) and battery drain led, with R² about 0.98, which the project flags as a near-deterministic label rather than a validated result. The disagreement between datasets is treated as an informative result. |
+| **Findings** | On the synthetic data, late-night usage and interaction density were the strongest predictors (R² about 0.93). On the external data, where the outcome is behavioural intensity rather than fatigue, apps installed (a task-switching proxy) and battery drain led, with R² about 0.98, which the project flags as a near-deterministic label rather than a validated result. The disagreement between datasets is treated as an informative result. |
 | **Limits** | Neither dataset is real passive-sensing data. Real validation needs consented behavioural data under ethics oversight, noted as the natural next step. |
 | **Stack** | <img src="https://img.shields.io/badge/Python-722F37?style=flat-square&labelColor=120A12" alt="Python"/> <img src="https://img.shields.io/badge/Pandas-722F37?style=flat-square&labelColor=120A12" alt="Pandas"/> <img src="https://img.shields.io/badge/NumPy-722F37?style=flat-square&labelColor=120A12" alt="NumPy"/> <img src="https://img.shields.io/badge/Matplotlib-722F37?style=flat-square&labelColor=120A12" alt="Matplotlib"/> <img src="https://img.shields.io/badge/Seaborn-722F37?style=flat-square&labelColor=120A12" alt="Seaborn"/> <img src="https://img.shields.io/badge/Scikit--learn-722F37?style=flat-square&labelColor=120A12" alt="Scikit--learn"/> |
 
@@ -127,7 +127,7 @@ flowchart LR
 | **Method** | Cognitive load audit, psychological mapping to working memory and attention limits, design interventions, and a conceptual Figma wireframe of the Instagram redesign. |
 | **Design goal** | Add completion signals and natural breakpoints so disengagement is easier and does not depend on self-control alone. |
 | **Deliverables** | Cognitive audits of Instagram and Spotify, intervention documents, a Figma wireframe, and a theory-backed design rationale. |
-| **Next** | Controlled user testing (task time, fatigue, disengagement rate) and experimental validation with cognitive load metrics. |
+| **Next** | Controlled user testing (task completion time, subjective fatigue and disengagement latency) and experimental validation with cognitive load metrics. |
 | **Stack** | <img src="https://img.shields.io/badge/Cognitive_Load_Theory-722F37?style=flat-square&labelColor=120A12" alt="Cognitive Load Theory"/> <img src="https://img.shields.io/badge/HCI-722F37?style=flat-square&labelColor=120A12" alt="HCI"/> <img src="https://img.shields.io/badge/Figma-722F37?style=flat-square&labelColor=120A12" alt="Figma"/> <img src="https://img.shields.io/badge/Design_Research-722F37?style=flat-square&labelColor=120A12" alt="Design Research"/> |
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
@@ -159,13 +159,13 @@ flowchart LR
 <sub>AEGIS-Eco data flow. My part: the Flask backend with relay control, and the dashboard frontend.</sub>
 
 ### [AI Cognitive Study Coach](https://github.com/shreya25bce11282-cpu/ai-cognitive-study-coach-)
-*A study fatigue and burnout tracker.*
+*A full-stack study fatigue and burnout tracker.*
 
 | | |
 |---|---|
 | **Problem** | Students notice burnout only after it has already hurt their performance. |
-| **Approach** | Express and PostgreSQL backend with a React client that tracks study fatigue and surfaces it as feedback. |
-| **Stack** | <img src="https://img.shields.io/badge/React-722F37?style=flat-square&labelColor=120A12" alt="React"/> <img src="https://img.shields.io/badge/Express-722F37?style=flat-square&labelColor=120A12" alt="Express"/> <img src="https://img.shields.io/badge/Node.js-722F37?style=flat-square&labelColor=120A12" alt="Node.js"/> <img src="https://img.shields.io/badge/PostgreSQL-722F37?style=flat-square&labelColor=120A12" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/JavaScript-722F37?style=flat-square&labelColor=120A12" alt="JavaScript"/> |
+| **Approach** | Users log timed sessions (classic or Pomodoro) and rate focus and fatigue. An Express and PostgreSQL API computes a weighted 0 to 100 burnout score from fatigue, focus decline, weekly volume and session frequency, and adds XP, streaks and achievements. An optional Gemini-powered coach answers from the user's own session history, and the app runs normally without an API key. |
+| **Stack** | <img src="https://img.shields.io/badge/React-722F37?style=flat-square&labelColor=120A12" alt="React"/> <img src="https://img.shields.io/badge/Express-722F37?style=flat-square&labelColor=120A12" alt="Express"/> <img src="https://img.shields.io/badge/Node.js-722F37?style=flat-square&labelColor=120A12" alt="Node.js"/> <img src="https://img.shields.io/badge/PostgreSQL-722F37?style=flat-square&labelColor=120A12" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/Gemini_API-722F37?style=flat-square&labelColor=120A12" alt="Gemini API"/> <img src="https://img.shields.io/badge/Zod-722F37?style=flat-square&labelColor=120A12" alt="Zod"/> <img src="https://img.shields.io/badge/JavaScript-722F37?style=flat-square&labelColor=120A12" alt="JavaScript"/> |
 
 ### [Document Q&amp;A System](https://github.com/shreya25bce11282-cpu/Document-Based-Question-Answering-System)
 *Chat with your PDF and Word files.*
@@ -173,25 +173,25 @@ flowchart LR
 | | |
 |---|---|
 | **Problem** | Finding answers across several long documents is slow. |
-| **Approach** | Upload PDF or DOCX files, query across multiple documents, keep per-session chat history and export answers. Calls the OpenAI API directly, with no LangChain. |
+| **Approach** | Upload PDF or DOCX files, query across multiple documents, keep per-session chat history and export answers. Documents go to the OpenAI Files API and are queried through the Responses API (gpt-4.1-mini), with no LangChain. |
 | **Stack** | <img src="https://img.shields.io/badge/Python-722F37?style=flat-square&labelColor=120A12" alt="Python"/> <img src="https://img.shields.io/badge/Streamlit-722F37?style=flat-square&labelColor=120A12" alt="Streamlit"/> <img src="https://img.shields.io/badge/OpenAI_API-722F37?style=flat-square&labelColor=120A12" alt="OpenAI API"/> <img src="https://img.shields.io/badge/NLP-722F37?style=flat-square&labelColor=120A12" alt="NLP"/> |
 
 ### [Campus Companion](https://github.com/shreya25bce11282-cpu/Campus-companion)
-*A mental wellness platform for college freshers.*
+*A front-end prototype of a mental wellness platform for college freshers.*
 
 | | |
 |---|---|
 | **Problem** | First-years deal with homesickness, academic pressure and social adjustment, often alone. |
-| **Approach** | A mobile-first React 18 and TypeScript app with AI-driven emotional support, peer networks, counselling resources and Recharts-based progress views. |
-| **Stack** | <img src="https://img.shields.io/badge/React_18-722F37?style=flat-square&labelColor=120A12" alt="React 18"/> <img src="https://img.shields.io/badge/TypeScript-722F37?style=flat-square&labelColor=120A12" alt="TypeScript"/> <img src="https://img.shields.io/badge/Tailwind_CSS-722F37?style=flat-square&labelColor=120A12" alt="Tailwind CSS"/> <img src="https://img.shields.io/badge/Recharts-722F37?style=flat-square&labelColor=120A12" alt="Recharts"/> |
+| **Approach** | A mobile-first React and TypeScript prototype with seven screens: mood check-in, mood journal with Recharts charts, peer support, counselling hub, emergency support and a resource library. The check-in chat uses rule-based replies as a placeholder for a future AI companion. |
+| **Stack** | <img src="https://img.shields.io/badge/React_19-722F37?style=flat-square&labelColor=120A12" alt="React 19"/> <img src="https://img.shields.io/badge/TypeScript-722F37?style=flat-square&labelColor=120A12" alt="TypeScript"/> <img src="https://img.shields.io/badge/Vite-722F37?style=flat-square&labelColor=120A12" alt="Vite"/> <img src="https://img.shields.io/badge/Tailwind_CSS-722F37?style=flat-square&labelColor=120A12" alt="Tailwind CSS"/> <img src="https://img.shields.io/badge/Recharts-722F37?style=flat-square&labelColor=120A12" alt="Recharts"/> |
 
 ### [Techfest 3D Interactive Website (UI/UX)](https://github.com/shreya25bce11282-cpu/Build-in-3D-techfest)
 *A cinematic 3D site for Techfest, IIT Bombay.*
 
 | | |
 |---|---|
-| **Problem** | Make a festival site feel like an experience, without dropping frames. |
-| **Approach** | A procedural scene using InstancedMeshes for particle rings, with GSAP ScrollTrigger wired to the Three.js camera so scrolling flies you through the structures. Bloom post-processing and a glassmorphism UI. |
+| **Problem** | Make a festival site feel like an experience rather than a page. |
+| **Approach** | A procedural React Three Fiber scene with GSAP ScrollTrigger wired to the Three.js camera, so scrolling flies you through the structures. Post-processing (bloom, chromatic aberration, vignette and film noise), cursor parallax and a Framer Motion glassmorphism UI. |
 | **Stack** | <img src="https://img.shields.io/badge/React-722F37?style=flat-square&labelColor=120A12" alt="React"/> <img src="https://img.shields.io/badge/Three.js-722F37?style=flat-square&labelColor=120A12" alt="Three.js"/> <img src="https://img.shields.io/badge/React_Three_Fiber-722F37?style=flat-square&labelColor=120A12" alt="React Three Fiber"/> <img src="https://img.shields.io/badge/GSAP-722F37?style=flat-square&labelColor=120A12" alt="GSAP"/> <img src="https://img.shields.io/badge/Framer_Motion-722F37?style=flat-square&labelColor=120A12" alt="Framer Motion"/> <img src="https://img.shields.io/badge/Vite-722F37?style=flat-square&labelColor=120A12" alt="Vite"/> |
 
 <details>
@@ -310,6 +310,10 @@ flowchart LR
 
 <img src="https://streak-stats.demolab.com?user=shreya25bce11282-cpu&background=120A12&ring=E58AAE&fire=E58AAE&currStreakNum=FFF4F8&sideNums=FFF4F8&currStreakLabel=E58AAE&sideLabels=FFF4F8&dates=FFF4F8&stroke=722F37&border=722F37" alt="Contribution streak"/>
 
+<br/>
+
+<img src="https://raw.githubusercontent.com/shreya25bce11282-cpu/shreya25bce11282-cpu/output/github-snake-custom.svg?v=2" alt="Contribution snake" width="100%"/>
+
 </div>
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
@@ -319,9 +323,8 @@ flowchart LR
 <a id="contact"></a>
 ### Let's Connect
 
-<a href="[https://www.linkedin.com/in/shreya-adhikary-933592391/]"><img src="https://img.shields.io/badge/LinkedIn-722F37?style=for-the-badge&logo=linkedin&logoColor=E58AAE&labelColor=120A12" alt="LinkedIn"/></a>
-<a href="https://YOUR-PORTFOLIO.example"><img src="https://img.shields.io/badge/Portfolio-722F37?style=for-the-badge&logo=googlechrome&logoColor=E58AAE&labelColor=120A12" alt="Portfolio"/></a>
-<a href="shreya.25bce11282@vitbhopal.ac.in"><img src="https://img.shields.io/badge/Email-722F37?style=for-the-badge&logo=gmail&logoColor=E58AAE&labelColor=120A12" alt="Email"/></a>
+<a href="https://www.linkedin.com/in/shreya-adhikary-933592391/"><img src="https://img.shields.io/badge/LinkedIn-722F37?style=for-the-badge&logo=linkedin&logoColor=E58AAE&labelColor=120A12" alt="LinkedIn"/></a>
+<a href="mailto:shreya.25bce11282@vitbhopal.ac.in"><img src="https://img.shields.io/badge/Email-722F37?style=for-the-badge&logo=gmail&logoColor=E58AAE&labelColor=120A12" alt="Email"/></a>
 
 <sub><i>Open to collaborations. Let's build something.</i></sub>
 
