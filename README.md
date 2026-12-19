@@ -12,7 +12,7 @@
 <br/>
 
 <img src="https://img.shields.io/badge/B.TECH_CSE-VIT_BHOPAL-722F37?style=for-the-badge&labelColor=120A12&logo=graduationcap&logoColor=E58AAE" alt="B.Tech CSE"/>
-<img src="https://img.shields.io/badge/BATCH-2029-722F37?style=for-the-badge&labelColor=120A12&color=722F37" alt="Batch 2029"/>
+<img src="https://img.shields.io/badge/BATCH-2029-722F37?style=for-the-badge&labelColor=120A12&color=722F37" alt="Batch 2025"/>
 <img src="https://img.shields.io/badge/FOCUS-AI_%C2%B7_COGNITION_%C2%B7_WEB-E58AAE?style=for-the-badge&labelColor=722F37&logoColor=120A12" alt="Focus"/>
 <img src="https://komarev.com/ghpvc/?username=shreya25bce11282-cpu&label=PROFILE+VIEWS&color=722F37&labelColor=120A12&style=for-the-badge" alt="Profile views"/>
 
