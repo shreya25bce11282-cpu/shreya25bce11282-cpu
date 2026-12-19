@@ -287,7 +287,6 @@ flowchart LR
 | Event / Team | Project | What it is |
 |---|---|---|
 | **Team Techtides** | AEGIS-Eco | Raspberry Pi occupancy system that saves energy |
-| **Smart India Hackathon** | Blind-Spot Patrol Drone | A drone that patrols the gaps in CCTV coverage |
 | **Design2Code 2.0** | Student Expense and Budget Tracker | React app for student budgeting |
 | **eYRC Logic Quest** | Verilog design tasks | Pipelined RISC-V CPU, built with Quartus and ModelSim |
 
@@ -320,9 +319,9 @@ flowchart LR
 <a id="contact"></a>
 ### Let's Connect
 
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-722F37?style=for-the-badge&logo=linkedin&logoColor=E58AAE&labelColor=120A12" alt="LinkedIn"/></a>
+<a href="[https://www.linkedin.com/in/shreya-adhikary-933592391/]"><img src="https://img.shields.io/badge/LinkedIn-722F37?style=for-the-badge&logo=linkedin&logoColor=E58AAE&labelColor=120A12" alt="LinkedIn"/></a>
 <a href="https://YOUR-PORTFOLIO.example"><img src="https://img.shields.io/badge/Portfolio-722F37?style=for-the-badge&logo=googlechrome&logoColor=E58AAE&labelColor=120A12" alt="Portfolio"/></a>
-<a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-722F37?style=for-the-badge&logo=gmail&logoColor=E58AAE&labelColor=120A12" alt="Email"/></a>
+<a href="shreya.25bce11282@vitbhopal.ac.in"><img src="https://img.shields.io/badge/Email-722F37?style=for-the-badge&logo=gmail&logoColor=E58AAE&labelColor=120A12" alt="Email"/></a>
 
 <sub><i>Open to collaborations. Let's build something.</i></sub>
 
