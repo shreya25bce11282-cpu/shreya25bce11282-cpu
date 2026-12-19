@@ -31,13 +31,17 @@ Hi, I'm **Shreya**, a second-year B.Tech CSE student at **VIT Bhopal** who likes
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<h4>Philosophy</h4>
-Build it end to end, then explain why it works. I like models that can justify their answers and systems that keep working when a sensor, a frame or an input goes wrong.
+<td width="33%" valign="top">
+<h4>Focus</h4>
+Applied machine learning, cognitive science and human-computer interaction, with the full-stack and embedded skills to build what I study.
 </td>
-<td width="50%" valign="top">
-<h4>Mission</h4>
-Turn ideas into working, explainable, human-centred software, from a Raspberry Pi on a classroom wall to a research study on how interfaces tire the mind.
+<td width="33%" valign="top">
+<h4>Approach</h4>
+Theory-driven, interpretable and transparent about limitations. I prefer models I can explain over models that only score well.
+</td>
+<td width="33%" valign="top">
+<h4>Open to</h4>
+Internships and research collaborations in applied AI, cognitive science and HCI, or in full-stack and edge computing.
 </td>
 </tr>
 </table>
